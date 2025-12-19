@@ -1,0 +1,233 @@
+.dashboard {
+    max-width: 1130px;
+    margin: 0 auto;
+    padding: 32px 20px 44px 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.logo {
+    color: #cfcaf8;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.profileIcon {
+    width: 46px;
+    height: 46px;
+    background: #282a31;
+    border-radius: 50%;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.hero {
+    background: linear-gradient(90deg, #262642 60%, #232329 100%);
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 38px 48px;
+    margin-bottom: 38px;
+    min-height: 180px;
+}
+
+.heroLeft h2 {
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.heroLeft p {
+    color: #bdbdd3;
+    font-size: 1rem;
+    margin-bottom: 18px;
+    margin-top: 0;
+}
+
+.ctaBtn {
+    background: #cfcaf8;
+    color: #18181b;
+    font-weight: 600;
+    border-radius: 22px;
+    border: none;
+    padding: 12px 32px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background 0.2s;
+}
+
+.ctaBtn:hover {
+    background: #ded9fd;
+}
+
+.heroRight .robot {
+    width: 140px;
+    height: 140px;
+    background: url("./ai-image.avif");
+    background-position: fit-cover;
+    background-size: cover; /* FIXED */
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+
+.sectionTitle {
+    color: #f8f8ff;
+    font-weight: 600;
+    margin-top: 38px;
+    margin-bottom: 22px;
+    font-size: 1.17rem;
+    letter-spacing: 0.02rem;
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 38px;
+}
+
+.card {
+    background: #24242c;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.13);
+    padding: 22px 18px 16px 18px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 210px;
+}
+
+.cardBadge {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    padding: 3px 13px;
+    border-radius: 15px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #d9d9e3;
+    background: #313141;
+}
+
+.cardBadgeTech {
+    background: #3d397c;
+    color: #dbd9fd;
+}
+
+.cardBadgeNontech {
+    background: #454657;
+    color: #bed9ff;
+}
+
+.cardIcon {
+    width: 48px;
+    height: 48px;
+    background: #282a31;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    color: #fff;
+    margin-bottom: 13px;
+}
+
+.bgPurple {
+    background: #8364e6;
+}
+
+.bgBlue {
+    background: #3a89f9;
+}
+
+.bgRed {
+    background: #e34f4f;
+}
+
+.cardTitle {
+    color: #fff;
+    font-size: 1.07rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.cardDateScore {
+    font-size: 0.96rem;
+    color: #a8a8b3;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cardDate {
+    color: #bbbccf;
+}
+
+.cardScore {
+    background: #1a1a26;
+    color: #b2aaff;
+    border-radius: 10px;
+    padding: 2px 10px;
+    margin-left: 11px;
+    font-size: 0.95rem;
+}
+
+.cardDesc {
+    color: #c5c4d0;
+    font-size: 0.97rem;
+    margin-bottom: 13px;
+    margin-top: 0;
+}
+
+.viewBtn,
+.takeBtn {
+    background: #cfcaf8;
+    color: #232329;
+    font-weight: 600;
+    border-radius: 19px;
+    border: none;
+    padding: 9px 0;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    margin-top: auto;
+    transition: background 0.2s;
+}
+
+.viewBtn:hover,
+.takeBtn:hover {
+    background: #ded9fd;
+}
+
+a,
+a:visited,
+a:focus {
+    text-decoration: none;
+}
+
+.logOut {
+    background: #e34f4f;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 19px;
+    border: none;
+    padding: 12px 32px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.logOut:hover {
+    background: #f06666;
+}
