@@ -30,7 +30,7 @@ function buildRequestBody(prompt) {
 }
 
 // Endpoint to generate interview questions
-app.post("/generate-questions", async (req, res) => {
+app.post("https://hireready-12.onrender.com/generate-questions", async (req, res) => {
     try {
         const { prompt } = req.body;
 
@@ -51,7 +51,7 @@ app.post("/generate-questions", async (req, res) => {
 });
 
 // Endpoint to generate review/feedback
-app.post("/generate-review", async (req, res) => {
+app.post("https://hireready-12.onrender.com/generate-review", async (req, res) => {
     try {
         const { prompt } = req.body;
 
