@@ -50,7 +50,7 @@ Do NOT include any explanations or extra text.
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:5000/generate-questions",
+                "https://hireready-12.onrender.com/generate-questions",
                 {
                     method: "POST",
                     headers: {
